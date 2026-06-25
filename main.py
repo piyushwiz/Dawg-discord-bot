@@ -33,9 +33,9 @@ async def on_message(message):
 
     if user_text:
         try:
-            #send the text to gemini 3.5 flash
+            #send the text to gemini 2.5 flash
             response = ai_client.models.generate_content(
-                model="gemini-3.5-flash",
+                model="gemini-2.5-flash",
                 contents=user_text
             )
             await message.reply(response.text)
